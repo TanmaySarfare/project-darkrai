@@ -1,774 +1,774 @@
 {
- "month": "2026-11",
+ "month": "2026-12",
  "source": "https://en.wikipedia.org/wiki/List_of_S%26P_500_companies",
  "stocks": [
   {
    "ticker": "MMM",
    "name": "3M",
    "sector": "Industrials",
-   "marketValue": 100.024
+   "marketValue": 99.166
   },
   {
    "ticker": "AOS",
    "name": "A. O. Smith",
    "sector": "Industrials",
-   "marketValue": 9.009
+   "marketValue": 8.798
   },
   {
    "ticker": "ABT",
    "name": "Abbott Laboratories",
    "sector": "Health Care",
-   "marketValue": 199.877
+   "marketValue": 184.365
   },
   {
    "ticker": "ABBV",
    "name": "AbbVie",
    "sector": "Health Care",
-   "marketValue": 520.999
+   "marketValue": 506.449
   },
   {
    "ticker": "ACN",
    "name": "Accenture",
    "sector": "Information Technology",
-   "marketValue": 161.718
+   "marketValue": 137.216
   },
   {
    "ticker": "ADBE",
    "name": "Adobe Inc.",
    "sector": "Information Technology",
-   "marketValue": 96.708
+   "marketValue": 86.564
   },
   {
    "ticker": "AMD",
    "name": "Advanced Micro Devices",
    "sector": "Information Technology",
-   "marketValue": 797.921
+   "marketValue": 768.479
   },
   {
    "ticker": "AES",
    "name": "AES Corporation",
    "sector": "Utilities",
-   "marketValue": 10.63
+   "marketValue": 10.732
   },
   {
    "ticker": "AFL",
    "name": "Aflac",
    "sector": "Financials",
-   "marketValue": 62.818
+   "marketValue": 62.078
   },
   {
    "ticker": "A",
    "name": "Agilent Technologies",
    "sector": "Health Care",
-   "marketValue": 49.956
+   "marketValue": 52.151
   },
   {
    "ticker": "APD",
    "name": "Air Products",
    "sector": "Materials",
-   "marketValue": 71.008
+   "marketValue": 71.131
   },
   {
    "ticker": "ABNB",
    "name": "Airbnb",
    "sector": "Consumer Discretionary",
-   "marketValue": 103.985
+   "marketValue": 107.99
   },
   {
    "ticker": "AKAM",
    "name": "Akamai Technologies",
    "sector": "Information Technology",
-   "marketValue": 12.35
+   "marketValue": 13.646
   },
   {
    "ticker": "ALB",
    "name": "Albemarle Corporation",
    "sector": "Materials",
-   "marketValue": 11.207
+   "marketValue": 9.918
   },
   {
    "ticker": "ARE",
    "name": "Alexandria Real Estate Equities",
    "sector": "Real Estate",
-   "marketValue": 8.011
+   "marketValue": 6.954
   },
   {
    "ticker": "ALGN",
    "name": "Align Technology",
    "sector": "Health Care",
-   "marketValue": 11.714
+   "marketValue": 11.137
   },
   {
    "ticker": "ALLE",
    "name": "Allegion",
    "sector": "Industrials",
-   "marketValue": 16.386
+   "marketValue": 16.219
   },
   {
    "ticker": "LNT",
    "name": "Alliant Energy",
    "sector": "Utilities",
-   "marketValue": 19.133
+   "marketValue": 19.12
   },
   {
    "ticker": "ALL",
    "name": "Allstate",
    "sector": "Financials",
-   "marketValue": 68.034
+   "marketValue": 65.515
   },
   {
    "ticker": "GOOGL",
    "name": "Alphabet Inc. (Class A)",
    "sector": "Communication Services",
-   "marketValue": 3552.105
+   "marketValue": 3604.847
   },
   {
    "ticker": "GOOG",
    "name": "Alphabet Inc. (Class C)",
    "sector": "Communication Services",
-   "marketValue": 3532.066
+   "marketValue": 3565.26
   },
   {
    "ticker": "MO",
    "name": "Altria",
    "sector": "Consumer Staples",
-   "marketValue": 129.765
+   "marketValue": 128.584
   },
   {
    "ticker": "AMZN",
    "name": "Amazon",
    "sector": "Consumer Discretionary",
-   "marketValue": 2876.619
+   "marketValue": 2834.232
   },
   {
    "ticker": "AMCR",
    "name": "Amcor",
    "sector": "Materials",
-   "marketValue": 22.404
+   "marketValue": 20.686
   },
   {
    "ticker": "AEE",
    "name": "Ameren",
    "sector": "Utilities",
-   "marketValue": 31.305
+   "marketValue": 31.858
   },
   {
    "ticker": "AEP",
    "name": "American Electric Power",
    "sector": "Utilities",
-   "marketValue": 70.375
+   "marketValue": 70.908
   },
   {
    "ticker": "AXP",
    "name": "American Express",
    "sector": "Financials",
-   "marketValue": 223.019
+   "marketValue": 215.767
   },
   {
    "ticker": "AIG",
    "name": "American International Group",
    "sector": "Financials",
-   "marketValue": 42.726
+   "marketValue": 42.279
   },
   {
    "ticker": "AMT",
    "name": "American Tower",
    "sector": "Real Estate",
-   "marketValue": 90.369
+   "marketValue": 84.676
   },
   {
    "ticker": "AWK",
    "name": "American Water Works",
    "sector": "Utilities",
-   "marketValue": 29.792
+   "marketValue": 30.517
   },
   {
    "ticker": "AMP",
    "name": "Ameriprise Financial",
    "sector": "Financials",
-   "marketValue": 45.786
+   "marketValue": 43.974
   },
   {
    "ticker": "AME",
    "name": "Ametek",
    "sector": "Industrials",
-   "marketValue": 54.356
+   "marketValue": 55.688
   },
   {
    "ticker": "AMGN",
    "name": "Amgen",
    "sector": "Health Care",
-   "marketValue": 258.682
+   "marketValue": 260.397
   },
   {
    "ticker": "APH",
    "name": "Amphenol",
    "sector": "Information Technology",
-   "marketValue": 195.096
+   "marketValue": 204.628
   },
   {
    "ticker": "ADI",
    "name": "Analog Devices",
    "sector": "Information Technology",
-   "marketValue": 196.85
+   "marketValue": 173.872
   },
   {
    "ticker": "AON",
    "name": "Aon plc",
    "sector": "Financials",
-   "marketValue": 73.124
+   "marketValue": 72.352
   },
   {
    "ticker": "APA",
    "name": "APA Corporation",
    "sector": "Energy",
-   "marketValue": 15.587
+   "marketValue": 16.079
   },
   {
    "ticker": "APO",
    "name": "Apollo Global Management",
    "sector": "Financials",
-   "marketValue": 72.51
+   "marketValue": 72.936
   },
   {
    "ticker": "AAPL",
    "name": "Apple Inc.",
    "sector": "Information Technology",
-   "marketValue": 5079.143
+   "marketValue": 5103.12
   },
   {
    "ticker": "AMAT",
    "name": "Applied Materials",
    "sector": "Information Technology",
-   "marketValue": 293.155
+   "marketValue": 266.26
   },
   {
    "ticker": "APP",
    "name": "AppLovin",
    "sector": "Communication Services",
-   "marketValue": 91.292
+   "marketValue": 140.633
   },
   {
    "ticker": "APTV",
    "name": "Aptiv",
    "sector": "Consumer Discretionary",
-   "marketValue": 8.982
+   "marketValue": 7.679
   },
   {
    "ticker": "ACGL",
    "name": "Arch Capital Group",
    "sector": "Financials",
-   "marketValue": 36.126
+   "marketValue": 34.61
   },
   {
    "ticker": "ADM",
    "name": "Archer Daniels Midland",
    "sector": "Consumer Staples",
-   "marketValue": 34.142
+   "marketValue": 32.332
   },
   {
    "ticker": "ARES",
    "name": "Ares Management",
    "sector": "Financials",
-   "marketValue": 31.126
+   "marketValue": 31.353
   },
   {
    "ticker": "ANET",
    "name": "Arista Networks",
    "sector": "Information Technology",
-   "marketValue": 225.103
+   "marketValue": 250.747
   },
   {
    "ticker": "AJG",
    "name": "Arthur J. Gallagher & Co.",
    "sector": "Financials",
-   "marketValue": 73.945
+   "marketValue": 73.671
   },
   {
    "ticker": "AIZ",
    "name": "Assurant",
    "sector": "Financials",
-   "marketValue": 15.217
+   "marketValue": 15.478
   },
   {
    "ticker": "T",
    "name": "AT&T",
    "sector": "Communication Services",
-   "marketValue": 147.057
+   "marketValue": 155.546
   },
   {
    "ticker": "ATO",
    "name": "Atmos Energy",
    "sector": "Utilities",
-   "marketValue": 29.818
+   "marketValue": 29.419
   },
   {
    "ticker": "ADSK",
    "name": "Autodesk",
    "sector": "Information Technology",
-   "marketValue": 56.449
+   "marketValue": 52.383
   },
   {
    "ticker": "ADP",
    "name": "Automatic Data Processing",
    "sector": "Industrials",
-   "marketValue": 119.825
+   "marketValue": 125.198
   },
   {
    "ticker": "AZO",
    "name": "AutoZone",
    "sector": "Consumer Discretionary",
-   "marketValue": 53.523
+   "marketValue": 51.685
   },
   {
    "ticker": "AVY",
    "name": "Avery Dennison",
    "sector": "Materials",
-   "marketValue": 14.613
+   "marketValue": 14.027
   },
   {
    "ticker": "AXON",
    "name": "Axon Enterprise",
    "sector": "Industrials",
-   "marketValue": 34.459
+   "marketValue": 28.359
   },
   {
    "ticker": "BKR",
    "name": "Baker Hughes",
    "sector": "Energy",
-   "marketValue": 49.525
+   "marketValue": 49.028
   },
   {
    "ticker": "BALL",
    "name": "Ball Corporation",
    "sector": "Materials",
-   "marketValue": 17.836
+   "marketValue": 17.312
   },
   {
    "ticker": "BAC",
    "name": "Bank of America",
    "sector": "Financials",
-   "marketValue": 356.258
+   "marketValue": 338.869
   },
   {
    "ticker": "BAX",
    "name": "Baxter International",
    "sector": "Health Care",
-   "marketValue": 13.71
+   "marketValue": 13.417
   },
   {
    "ticker": "BDX",
    "name": "Becton Dickinson",
    "sector": "Health Care",
-   "marketValue": 56.981
+   "marketValue": 58.374
   },
   {
    "ticker": "BRK-B",
    "name": "Berkshire Hathaway",
    "sector": "Financials",
-   "marketValue": 1239.664
+   "marketValue": 1220.175
   },
   {
    "ticker": "BBY",
    "name": "Best Buy",
    "sector": "Consumer Discretionary",
-   "marketValue": 21.258
+   "marketValue": 21.971
   },
   {
    "ticker": "TECH",
    "name": "Bio-Techne",
    "sector": "Health Care",
-   "marketValue": 11.423
+   "marketValue": 11.466
   },
   {
    "ticker": "BIIB",
    "name": "Biogen",
    "sector": "Health Care",
-   "marketValue": 37.614
+   "marketValue": 38.098
   },
   {
    "ticker": "BLK",
    "name": "BlackRock",
    "sector": "Financials",
-   "marketValue": 189.617
+   "marketValue": 181.596
   },
   {
    "ticker": "BX",
    "name": "Blackstone Inc.",
    "sector": "Financials",
-   "marketValue": 94.256
+   "marketValue": 97.374
   },
   {
    "ticker": "XYZ",
    "name": "Block, Inc.",
    "sector": "Financials",
-   "marketValue": 52.648
+   "marketValue": 49.072
   },
   {
    "ticker": "BE",
    "name": "Bloom Energy",
    "sector": "Industrials",
-   "marketValue": 59.226
+   "marketValue": 67.439
   },
   {
    "ticker": "BNY",
    "name": "BNY Mellon",
    "sector": "Financials",
-   "marketValue": 102.765
+   "marketValue": 101.964
   },
   {
    "ticker": "BA",
    "name": "Boeing",
    "sector": "Industrials",
-   "marketValue": 140.264
+   "marketValue": 138.564
   },
   {
    "ticker": "BKNG",
    "name": "Booking Holdings",
    "sector": "Consumer Discretionary",
-   "marketValue": 128.464
+   "marketValue": 113.251
   },
   {
    "ticker": "BSX",
    "name": "Boston Scientific",
    "sector": "Health Care",
-   "marketValue": 66.415
+   "marketValue": 64.625
   },
   {
    "ticker": "BMY",
    "name": "Bristol Myers Squibb",
    "sector": "Health Care",
-   "marketValue": 131.21
+   "marketValue": 128.328
   },
   {
    "ticker": "AVGO",
    "name": "Broadcom",
    "sector": "Information Technology",
-   "marketValue": 1553.721
+   "marketValue": 1634.204
   },
   {
    "ticker": "BR",
    "name": "Broadridge Financial Solutions",
    "sector": "Industrials",
-   "marketValue": 21.371
+   "marketValue": 20.493
   },
   {
    "ticker": "BRO",
    "name": "Brown & Brown",
    "sector": "Financials",
-   "marketValue": 24.509
+   "marketValue": 25.194
   },
   {
    "ticker": "BF-B",
    "name": "Brown\u2013Forman",
    "sector": "Consumer Staples",
-   "marketValue": 14.078
+   "marketValue": 13.289
   },
   {
    "ticker": "BG",
    "name": "Bunge Global",
    "sector": "Consumer Staples",
-   "marketValue": 18.64
+   "marketValue": 17.767
   },
   {
    "ticker": "BXP",
    "name": "BXP, Inc.",
    "sector": "Real Estate",
-   "marketValue": 10.531
+   "marketValue": 10.111
   },
   {
    "ticker": "CHRW",
    "name": "C.H. Robinson",
    "sector": "Industrials",
-   "marketValue": 15.518
+   "marketValue": 16.885
   },
   {
    "ticker": "CDNS",
    "name": "Cadence Design Systems",
    "sector": "Information Technology",
-   "marketValue": 90.413
+   "marketValue": 84.16
   },
   {
    "ticker": "CPT",
    "name": "Camden Property Trust",
    "sector": "Real Estate",
-   "marketValue": 12.092
+   "marketValue": 9.846
   },
   {
    "ticker": "COF",
    "name": "Capital One",
    "sector": "Financials",
-   "marketValue": 126.568
+   "marketValue": 111.022
   },
   {
    "ticker": "CAH",
    "name": "Cardinal Health",
    "sector": "Health Care",
-   "marketValue": 60.652
+   "marketValue": 61.317
   },
   {
    "ticker": "CCL",
    "name": "Carnival Corporation",
    "sector": "Consumer Discretionary",
-   "marketValue": 42.113
+   "marketValue": 39.357
   },
   {
    "ticker": "CARR",
    "name": "Carrier Global",
    "sector": "Industrials",
-   "marketValue": 45.539
+   "marketValue": 44.786
   },
   {
    "ticker": "CVNA",
    "name": "Carvana",
    "sector": "Consumer Discretionary",
-   "marketValue": 55.837
+   "marketValue": 53.091
   },
   {
    "ticker": "CASY",
    "name": "Casey's",
    "sector": "Consumer Staples",
-   "marketValue": 24.942
+   "marketValue": 26.212
   },
   {
    "ticker": "CAT",
    "name": "Caterpillar Inc.",
    "sector": "Industrials",
-   "marketValue": 271.806
+   "marketValue": 271.85
   },
   {
    "ticker": "CBOE",
    "name": "Cboe Global Markets",
    "sector": "Financials",
-   "marketValue": 36.016
+   "marketValue": 38.79
   },
   {
    "ticker": "CBRE",
    "name": "CBRE Group",
    "sector": "Real Estate",
-   "marketValue": 40.667
+   "marketValue": 39.425
   },
   {
    "ticker": "CDW",
    "name": "CDW Corporation",
    "sector": "Information Technology",
-   "marketValue": 21.097
+   "marketValue": 21.583
   },
   {
    "ticker": "COR",
    "name": "Cencora",
    "sector": "Health Care",
-   "marketValue": 67.553
+   "marketValue": 67.04
   },
   {
    "ticker": "CNC",
    "name": "Centene Corporation",
    "sector": "Health Care",
-   "marketValue": 37.63
+   "marketValue": 31.6
   },
   {
    "ticker": "CNP",
    "name": "CenterPoint Energy",
    "sector": "Utilities",
-   "marketValue": 27.205
+   "marketValue": 27.508
   },
   {
    "ticker": "CF",
    "name": "CF Industries",
    "sector": "Materials",
-   "marketValue": 16.901
+   "marketValue": 17.775
   },
   {
    "ticker": "CRL",
    "name": "Charles River Laboratories",
    "sector": "Health Care",
-   "marketValue": 15.577
+   "marketValue": 17.353
   },
   {
    "ticker": "SCHW",
    "name": "Charles Schwab Corporation",
    "sector": "Financials",
-   "marketValue": 161.468
+   "marketValue": 161.416
   },
   {
    "ticker": "CHTR",
    "name": "Charter Communications",
    "sector": "Communication Services",
-   "marketValue": 13.764
+   "marketValue": 17.421
   },
   {
    "ticker": "CVX",
    "name": "Chevron Corporation",
    "sector": "Energy",
-   "marketValue": 423.289
+   "marketValue": 421.783
   },
   {
    "ticker": "CMG",
    "name": "Chipotle Mexican Grill",
    "sector": "Consumer Discretionary",
-   "marketValue": 44.527
+   "marketValue": 48.556
   },
   {
    "ticker": "CB",
    "name": "Chubb Limited",
    "sector": "Financials",
-   "marketValue": 142.963
+   "marketValue": 144.057
   },
   {
    "ticker": "CHD",
    "name": "Church & Dwight",
    "sector": "Consumer Staples",
-   "marketValue": 26.443
+   "marketValue": 26.582
   },
   {
    "ticker": "CIEN",
    "name": "Ciena",
    "sector": "Information Technology",
-   "marketValue": 38.606
+   "marketValue": 41.988
   },
   {
    "ticker": "CI",
    "name": "Cigna",
    "sector": "Health Care",
-   "marketValue": 80.702
+   "marketValue": 70.945
   },
   {
    "ticker": "CINF",
    "name": "Cincinnati Financial",
    "sector": "Financials",
-   "marketValue": 29.241
+   "marketValue": 29.126
   },
   {
    "ticker": "CTAS",
    "name": "Cintas",
    "sector": "Industrials",
-   "marketValue": 90.942
+   "marketValue": 89.314
   },
   {
    "ticker": "CSCO",
    "name": "Cisco",
    "sector": "Information Technology",
-   "marketValue": 408.491
+   "marketValue": 401.44
   },
   {
    "ticker": "C",
    "name": "Citigroup",
    "sector": "Financials",
-   "marketValue": 206.47
+   "marketValue": 198.327
   },
   {
    "ticker": "CFG",
    "name": "Citizens Financial Group",
    "sector": "Financials",
-   "marketValue": 27.625
+   "marketValue": 25.961
   },
   {
    "ticker": "CLX",
    "name": "Clorox",
    "sector": "Consumer Staples",
-   "marketValue": 11.992
+   "marketValue": 13.34
   },
   {
    "ticker": "CME",
    "name": "CME Group",
    "sector": "Financials",
-   "marketValue": 110.34
+   "marketValue": 115.756
   },
   {
    "ticker": "CMS",
    "name": "CMS Energy",
    "sector": "Utilities",
-   "marketValue": 22.261
+   "marketValue": 22.321
   },
   {
    "ticker": "KO",
    "name": "Coca-Cola Company (The)",
    "sector": "Consumer Staples",
-   "marketValue": 412.122
+   "marketValue": 410.552
   },
   {
    "ticker": "CTSH",
    "name": "Cognizant",
    "sector": "Information Technology",
-   "marketValue": 29.406
+   "marketValue": 28.369
   },
   {
    "ticker": "COHR",
    "name": "Coherent Corp.",
    "sector": "Information Technology",
-   "marketValue": 38.419
+   "marketValue": 51.446
   },
   {
    "ticker": "COIN",
    "name": "Coinbase",
    "sector": "Financials",
-   "marketValue": 40.112
+   "marketValue": 28.536
   },
   {
    "ticker": "CL",
    "name": "Colgate-Palmolive",
    "sector": "Consumer Staples",
-   "marketValue": 78.506
+   "marketValue": 78.109
   },
   {
    "ticker": "CMCSA",
    "name": "Comcast",
    "sector": "Communication Services",
-   "marketValue": 88.243
+   "marketValue": 90.444
   },
   {
    "ticker": "FIX",
    "name": "Comfort Systems USA",
    "sector": "Industrials",
-   "marketValue": 38.408
+   "marketValue": 43.905
   },
   {
    "ticker": "COP",
    "name": "ConocoPhillips",
    "sector": "Energy",
-   "marketValue": 166.833
+   "marketValue": 166.591
   },
   {
    "ticker": "ED",
    "name": "Consolidated Edison",
    "sector": "Utilities",
-   "marketValue": 44.49
+   "marketValue": 44.323
   },
   {
    "ticker": "STZ",
    "name": "Constellation Brands",
    "sector": "Consumer Staples",
-   "marketValue": 24.62
+   "marketValue": 24.581
   },
   {
    "ticker": "CEG",
    "name": "Constellation Energy",
    "sector": "Utilities",
-   "marketValue": 87.06
+   "marketValue": 91.663
   },
   {
    "ticker": "COO",
    "name": "Cooper Companies (The)",
    "sector": "Health Care",
-   "marketValue": 12.25
+   "marketValue": 11.309
   },
   {
    "ticker": "CPRT",
    "name": "Copart",
    "sector": "Industrials",
-   "marketValue": 30.217
+   "marketValue": 27.676
   },
   {
    "ticker": "GLW",
    "name": "Corning Inc.",
    "sector": "Information Technology",
-   "marketValue": 102.309
+   "marketValue": 100.672
   },
   {
    "ticker": "CPAY",
    "name": "Corpay",
    "sector": "Financials",
-   "marketValue": 27.485
+   "marketValue": 29.559
   },
   {
    "ticker": "CSGP",
@@ -780,2245 +780,2245 @@
    "ticker": "COST",
    "name": "Costco",
    "sector": "Consumer Staples",
-   "marketValue": 463.722
+   "marketValue": 482.924
   },
   {
    "ticker": "CRH",
    "name": "CRH plc",
    "sector": "Materials",
-   "marketValue": 65.725
+   "marketValue": 62.977
   },
   {
    "ticker": "CRWD",
    "name": "CrowdStrike",
    "sector": "Information Technology",
-   "marketValue": 246.768
+   "marketValue": 241.087
   },
   {
    "ticker": "CCI",
    "name": "Crown Castle",
    "sector": "Real Estate",
-   "marketValue": 39.214
+   "marketValue": 35.706
   },
   {
    "ticker": "CSX",
    "name": "CSX Corporation",
    "sector": "Industrials",
-   "marketValue": 96.421
+   "marketValue": 96.338
   },
   {
    "ticker": "CMI",
    "name": "Cummins",
    "sector": "Industrials",
-   "marketValue": 64.956
+   "marketValue": 62.347
   },
   {
    "ticker": "CVS",
    "name": "CVS Health",
    "sector": "Health Care",
-   "marketValue": 102.266
+   "marketValue": 106.478
   },
   {
    "ticker": "DHR",
    "name": "Danaher Corporation",
    "sector": "Health Care",
-   "marketValue": 165.153
+   "marketValue": 161.404
   },
   {
    "ticker": "DRI",
    "name": "Darden Restaurants",
    "sector": "Consumer Discretionary",
-   "marketValue": 26.092
+   "marketValue": 27.742
   },
   {
    "ticker": "DDOG",
    "name": "Datadog",
    "sector": "Information Technology",
-   "marketValue": 67.765
+   "marketValue": 66.667
   },
   {
    "ticker": "DVA",
    "name": "DaVita",
    "sector": "Health Care",
-   "marketValue": 12.118
+   "marketValue": 10.184
   },
   {
    "ticker": "DECK",
    "name": "Deckers Brands",
    "sector": "Consumer Discretionary",
-   "marketValue": 11.894
+   "marketValue": 11.039
   },
   {
    "ticker": "DE",
    "name": "Deere & Company",
    "sector": "Industrials",
-   "marketValue": 182.402
+   "marketValue": 174.634
   },
   {
    "ticker": "DELL",
    "name": "Dell Technologies",
    "sector": "Information Technology",
-   "marketValue": 236.751
+   "marketValue": 226.937
   },
   {
    "ticker": "DAL",
    "name": "Delta Air Lines",
    "sector": "Industrials",
-   "marketValue": 58.712
+   "marketValue": 54.705
   },
   {
    "ticker": "DVN",
    "name": "Devon Energy",
    "sector": "Energy",
-   "marketValue": 48.532
+   "marketValue": 51.328
   },
   {
    "ticker": "DXCM",
    "name": "Dexcom",
    "sector": "Health Care",
-   "marketValue": 32.999
+   "marketValue": 32.01
   },
   {
    "ticker": "FANG",
    "name": "Diamondback Energy",
    "sector": "Energy",
-   "marketValue": 51.068
+   "marketValue": 52.657
   },
   {
    "ticker": "DLR",
    "name": "Digital Realty",
    "sector": "Real Estate",
-   "marketValue": 68.59
+   "marketValue": 64.652
   },
   {
    "ticker": "DG",
    "name": "Dollar General",
    "sector": "Consumer Staples",
-   "marketValue": 31.248
+   "marketValue": 29.084
   },
   {
    "ticker": "DLTR",
    "name": "Dollar Tree",
    "sector": "Consumer Staples",
-   "marketValue": 27.582
+   "marketValue": 27.299
   },
   {
    "ticker": "D",
    "name": "Dominion Energy",
    "sector": "Utilities",
-   "marketValue": 61.35
+   "marketValue": 61.6
   },
   {
    "ticker": "DPZ",
    "name": "Domino's",
    "sector": "Consumer Discretionary",
-   "marketValue": 11.207
+   "marketValue": 11.599
   },
   {
    "ticker": "DASH",
    "name": "DoorDash",
    "sector": "Consumer Discretionary",
-   "marketValue": 86.581
+   "marketValue": 76.871
   },
   {
    "ticker": "DOV",
    "name": "Dover Corporation",
    "sector": "Industrials",
-   "marketValue": 28.284
+   "marketValue": 28.308
   },
   {
    "ticker": "DOW",
    "name": "Dow Inc.",
    "sector": "Materials",
-   "marketValue": 23.671
+   "marketValue": 21.369
   },
   {
    "ticker": "DHI",
    "name": "D. R. Horton",
    "sector": "Consumer Discretionary",
-   "marketValue": 42.613
+   "marketValue": 39.585
   },
   {
    "ticker": "DTE",
    "name": "DTE Energy",
    "sector": "Utilities",
-   "marketValue": 28.618
+   "marketValue": 29.039
   },
   {
    "ticker": "DUK",
    "name": "Duke Energy",
    "sector": "Utilities",
-   "marketValue": 101.042
+   "marketValue": 102.493
   },
   {
    "ticker": "DD",
    "name": "DuPont",
    "sector": "Industrials",
-   "marketValue": 19.988
+   "marketValue": 20.856
   },
   {
    "ticker": "ETN",
    "name": "Eaton Corporation",
    "sector": "Industrials",
-   "marketValue": 137.172
+   "marketValue": 137.111
   },
   {
    "ticker": "EBAY",
    "name": "eBay Inc.",
    "sector": "Consumer Discretionary",
-   "marketValue": 54.941
+   "marketValue": 48.233
   },
   {
    "ticker": "ECHO",
    "name": "EchoStar",
    "sector": "Communication Services",
-   "marketValue": 28.696
+   "marketValue": 27.575
   },
   {
    "ticker": "ECL",
    "name": "Ecolab",
    "sector": "Materials",
-   "marketValue": 88.35
+   "marketValue": 87.39
   },
   {
    "ticker": "EIX",
    "name": "Edison International",
    "sector": "Utilities",
-   "marketValue": 23.657
+   "marketValue": 24.492
   },
   {
    "ticker": "EW",
    "name": "Edwards Lifesciences",
    "sector": "Health Care",
-   "marketValue": 57.277
+   "marketValue": 60.665
   },
   {
    "ticker": "ELV",
    "name": "Elevance Health",
    "sector": "Health Care",
-   "marketValue": 94.16
+   "marketValue": 81.652
   },
   {
    "ticker": "EME",
    "name": "Emcor",
    "sector": "Industrials",
-   "marketValue": 27.988
+   "marketValue": 30.362
   },
   {
    "ticker": "EMR",
    "name": "Emerson Electric",
    "sector": "Industrials",
-   "marketValue": 95.071
+   "marketValue": 92.988
   },
   {
    "ticker": "ETR",
    "name": "Entergy",
    "sector": "Utilities",
-   "marketValue": 53.469
+   "marketValue": 52.707
   },
   {
    "ticker": "EOG",
    "name": "EOG Resources",
    "sector": "Energy",
-   "marketValue": 77.137
+   "marketValue": 80.051
   },
   {
    "ticker": "EQT",
    "name": "EQT Corporation",
    "sector": "Energy",
-   "marketValue": 32.854
+   "marketValue": 33.098
   },
   {
    "ticker": "EFX",
    "name": "Equifax",
    "sector": "Industrials",
-   "marketValue": 22.582
+   "marketValue": 21.28
   },
   {
    "ticker": "EQIX",
    "name": "Equinix",
    "sector": "Real Estate",
-   "marketValue": 104.343
+   "marketValue": 100.806
   },
   {
    "ticker": "ERIE",
    "name": "Erie Indemnity",
    "sector": "Financials",
-   "marketValue": 14.639
+   "marketValue": 14.544
   },
   {
    "ticker": "ESS",
    "name": "Essex Property Trust",
    "sector": "Real Estate",
-   "marketValue": 17.45
+   "marketValue": 17.535
   },
   {
    "ticker": "EL",
    "name": "Est\u00e9e Lauder Companies (The)",
    "sector": "Consumer Staples",
-   "marketValue": 40.596
+   "marketValue": 42.829
   },
   {
    "ticker": "EG",
    "name": "Everest Group",
    "sector": "Financials",
-   "marketValue": 15.606
+   "marketValue": 15.836
   },
   {
    "ticker": "EVRG",
    "name": "Evergy",
    "sector": "Utilities",
-   "marketValue": 19.877
+   "marketValue": 20.749
   },
   {
    "ticker": "P",
    "name": "Everpure",
    "sector": "Information Technology",
-   "marketValue": 37.245
+   "marketValue": 37.451
   },
   {
    "ticker": "ES",
    "name": "Eversource Energy",
    "sector": "Utilities",
-   "marketValue": 26.541
+   "marketValue": 27.23
   },
   {
    "ticker": "EXC",
    "name": "Exelon",
    "sector": "Utilities",
-   "marketValue": 47.854
+   "marketValue": 47.905
   },
   {
    "ticker": "EXE",
    "name": "Expand Energy",
    "sector": "Energy",
-   "marketValue": 20.165
+   "marketValue": 20.387
   },
   {
    "ticker": "EXPE",
    "name": "Expedia Group",
    "sector": "Consumer Discretionary",
-   "marketValue": 37.913
+   "marketValue": 30.335
   },
   {
    "ticker": "EXPD",
    "name": "Expeditors International",
    "sector": "Industrials",
-   "marketValue": 25.698
+   "marketValue": 26.929
   },
   {
    "ticker": "EXR",
    "name": "Extra Space Storage",
    "sector": "Real Estate",
-   "marketValue": 34.023
+   "marketValue": 33.184
   },
   {
    "ticker": "XOM",
    "name": "ExxonMobil",
    "sector": "Energy",
-   "marketValue": 690.49
+   "marketValue": 668.727
   },
   {
    "ticker": "FFIV",
    "name": "F5, Inc.",
    "sector": "Information Technology",
-   "marketValue": 18.732
+   "marketValue": 18.901
   },
   {
    "ticker": "FDS",
    "name": "FactSet",
    "sector": "Financials",
-   "marketValue": 12.069
+   "marketValue": 11.567
   },
   {
    "ticker": "FICO",
    "name": "Fair Isaac",
    "sector": "Information Technology",
-   "marketValue": 15.141
+   "marketValue": 14.768
   },
   {
    "ticker": "FAST",
    "name": "Fastenal",
    "sector": "Industrials",
-   "marketValue": 61.048
+   "marketValue": 61.306
   },
   {
    "ticker": "FRT",
    "name": "Federal Realty Investment Trust",
    "sector": "Real Estate",
-   "marketValue": 9.96
+   "marketValue": 9.689
   },
   {
    "ticker": "FDX",
    "name": "FedEx",
    "sector": "Industrials",
-   "marketValue": 77.145
+   "marketValue": 76.324
   },
   {
    "ticker": "FDXF",
    "name": "FedEx Freight",
    "sector": "Industrials",
-   "marketValue": 19.353
+   "marketValue": 19.788
   },
   {
    "ticker": "FERG",
    "name": "Ferguson Enterprises",
    "sector": "Industrials",
-   "marketValue": 48.079
+   "marketValue": 50.384
   },
   {
    "ticker": "FIS",
    "name": "Fidelity National Information Services",
    "sector": "Financials",
-   "marketValue": 15.347
+   "marketValue": 13.892
   },
   {
    "ticker": "FITB",
    "name": "Fifth Third Bancorp",
    "sector": "Financials",
-   "marketValue": 49.625
+   "marketValue": 46.145
   },
   {
    "ticker": "FSLR",
    "name": "First Solar",
    "sector": "Information Technology",
-   "marketValue": 20.906
+   "marketValue": 16.385
   },
   {
    "ticker": "FE",
    "name": "FirstEnergy",
    "sector": "Utilities",
-   "marketValue": 27.312
+   "marketValue": 27.775
   },
   {
    "ticker": "FISV",
    "name": "Fiserv",
    "sector": "Financials",
-   "marketValue": 32.996
+   "marketValue": 30.492
   },
   {
    "ticker": "FLEX",
    "name": "Flex Ltd.",
    "sector": "Information Technology",
-   "marketValue": 28.537
+   "marketValue": 29.634
   },
   {
    "ticker": "F",
    "name": "Ford Motor Company",
    "sector": "Consumer Discretionary",
-   "marketValue": 50.594
+   "marketValue": 47.0
   },
   {
    "ticker": "FTNT",
    "name": "Fortinet",
    "sector": "Information Technology",
-   "marketValue": 95.064
+   "marketValue": 107.385
   },
   {
    "ticker": "FTV",
    "name": "Fortive",
    "sector": "Industrials",
-   "marketValue": 20.341
+   "marketValue": 20.246
   },
   {
    "ticker": "FOXA",
    "name": "Fox Corporation (Class A)",
    "sector": "Communication Services",
-   "marketValue": 29.378
+   "marketValue": 38.893
   },
   {
    "ticker": "FOX",
    "name": "Fox Corporation (Class B)",
    "sector": "Communication Services",
-   "marketValue": 25.991
+   "marketValue": 25.863
   },
   {
    "ticker": "BEN",
    "name": "Franklin Resources",
    "sector": "Financials",
-   "marketValue": 17.209
+   "marketValue": 17.979
   },
   {
    "ticker": "FCX",
    "name": "Freeport-McMoRan",
    "sector": "Materials",
-   "marketValue": 89.895
+   "marketValue": 76.188
   },
   {
    "ticker": "GRMN",
    "name": "Garmin",
    "sector": "Consumer Discretionary",
-   "marketValue": 55.718
+   "marketValue": 56.308
   },
   {
    "ticker": "IT",
    "name": "Gartner",
    "sector": "Information Technology",
-   "marketValue": 13.07
+   "marketValue": 11.692
   },
   {
    "ticker": "GE",
    "name": "GE Aerospace",
    "sector": "Industrials",
-   "marketValue": 341.825
+   "marketValue": 351.898
   },
   {
    "ticker": "GEHC",
    "name": "GE HealthCare",
    "sector": "Health Care",
-   "marketValue": 38.798
+   "marketValue": 38.115
   },
   {
    "ticker": "GEV",
    "name": "GE Vernova",
    "sector": "Industrials",
-   "marketValue": 220.431
+   "marketValue": 215.564
   },
   {
    "ticker": "GEN",
    "name": "Gen Digital",
    "sector": "Information Technology",
-   "marketValue": 18.326
+   "marketValue": 18.667
   },
   {
    "ticker": "GNRC",
    "name": "Generac",
    "sector": "Industrials",
-   "marketValue": 11.168
+   "marketValue": 13.611
   },
   {
    "ticker": "GD",
    "name": "General Dynamics",
    "sector": "Industrials",
-   "marketValue": 98.597
+   "marketValue": 100.887
   },
   {
    "ticker": "GIS",
    "name": "General Mills",
    "sector": "Consumer Staples",
-   "marketValue": 19.169
+   "marketValue": 18.34
   },
   {
    "ticker": "GM",
    "name": "General Motors",
    "sector": "Consumer Discretionary",
-   "marketValue": 78.473
+   "marketValue": 71.035
   },
   {
    "ticker": "GPC",
    "name": "Genuine Parts Company",
    "sector": "Consumer Discretionary",
-   "marketValue": 17.425
+   "marketValue": 17.093
   },
   {
    "ticker": "GILD",
    "name": "Gilead Sciences",
    "sector": "Health Care",
-   "marketValue": 216.414
+   "marketValue": 216.966
   },
   {
    "ticker": "GPN",
    "name": "Global Payments",
    "sector": "Financials",
-   "marketValue": 25.427
+   "marketValue": 25.443
   },
   {
    "ticker": "GL",
    "name": "Globe Life",
    "sector": "Financials",
-   "marketValue": 12.428
+   "marketValue": 11.551
   },
   {
    "ticker": "GDDY",
    "name": "GoDaddy",
    "sector": "Information Technology",
-   "marketValue": 14.985
+   "marketValue": 12.449
   },
   {
    "ticker": "GS",
    "name": "Goldman Sachs",
    "sector": "Financials",
-   "marketValue": 267.667
+   "marketValue": 245.697
   },
   {
    "ticker": "HAL",
    "name": "Halliburton",
    "sector": "Energy",
-   "marketValue": 27.295
+   "marketValue": 26.927
   },
   {
    "ticker": "HIG",
    "name": "Hartford (The)",
    "sector": "Financials",
-   "marketValue": 36.932
+   "marketValue": 36.587
   },
   {
    "ticker": "HAS",
    "name": "Hasbro",
    "sector": "Consumer Discretionary",
-   "marketValue": 17.004
+   "marketValue": 15.886
   },
   {
    "ticker": "HCA",
    "name": "HCA Healthcare",
    "sector": "Health Care",
-   "marketValue": 106.681
+   "marketValue": 95.673
   },
   {
    "ticker": "DOC",
    "name": "Healthpeak Properties",
    "sector": "Real Estate",
-   "marketValue": 13.908
+   "marketValue": 14.129
   },
   {
    "ticker": "HSIC",
    "name": "Henry Schein",
    "sector": "Health Care",
-   "marketValue": 9.754
+   "marketValue": 9.293
   },
   {
    "ticker": "HSY",
    "name": "Hershey Company (The)",
    "sector": "Consumer Staples",
-   "marketValue": 35.071
+   "marketValue": 36.196
   },
   {
    "ticker": "HPE",
    "name": "Hewlett Packard Enterprise",
    "sector": "Information Technology",
-   "marketValue": 66.493
+   "marketValue": 60.575
   },
   {
    "ticker": "HLT",
    "name": "Hilton Worldwide",
    "sector": "Consumer Discretionary",
-   "marketValue": 83.78
+   "marketValue": 82.878
   },
   {
    "ticker": "HD",
    "name": "Home Depot (The)",
    "sector": "Consumer Discretionary",
-   "marketValue": 354.619
+   "marketValue": 355.45
   },
   {
    "ticker": "HONA",
    "name": "Honeywell Aerospace",
    "sector": "Industrials",
-   "marketValue": 49.581
+   "marketValue": 54.371
   },
   {
    "ticker": "HON",
    "name": "Honeywell Technologies",
    "sector": "Industrials",
-   "marketValue": 72.411
+   "marketValue": 74.506
   },
   {
    "ticker": "HRL",
    "name": "Hormel Foods",
    "sector": "Consumer Staples",
-   "marketValue": 12.526
+   "marketValue": 12.08
   },
   {
    "ticker": "HST",
    "name": "Host Hotels & Resorts",
    "sector": "Real Estate",
-   "marketValue": 17.889
+   "marketValue": 17.441
   },
   {
    "ticker": "HWM",
    "name": "Howmet Aerospace",
    "sector": "Industrials",
-   "marketValue": 84.924
+   "marketValue": 91.462
   },
   {
    "ticker": "HPQ",
    "name": "HP Inc.",
    "sector": "Information Technology",
-   "marketValue": 26.991
+   "marketValue": 28.095
   },
   {
    "ticker": "HUBB",
    "name": "Hubbell Incorporated",
    "sector": "Industrials",
-   "marketValue": 23.155
+   "marketValue": 23.716
   },
   {
    "ticker": "HUM",
    "name": "Humana",
    "sector": "Health Care",
-   "marketValue": 50.124
+   "marketValue": 51.442
   },
   {
    "ticker": "HBAN",
    "name": "Huntington Bancshares",
    "sector": "Financials",
-   "marketValue": 32.367
+   "marketValue": 29.737
   },
   {
    "ticker": "HII",
    "name": "Huntington Ingalls Industries",
    "sector": "Industrials",
-   "marketValue": 11.979
+   "marketValue": 12.039
   },
   {
    "ticker": "IBM",
    "name": "IBM",
    "sector": "Information Technology",
-   "marketValue": 240.363
+   "marketValue": 238.643
   },
   {
    "ticker": "IEX",
    "name": "IDEX Corporation",
    "sector": "Industrials",
-   "marketValue": 17.165
+   "marketValue": 17.668
   },
   {
    "ticker": "IDXX",
    "name": "Idexx Laboratories",
    "sector": "Health Care",
-   "marketValue": 55.036
+   "marketValue": 56.874
   },
   {
    "ticker": "ITW",
    "name": "Illinois Tool Works",
    "sector": "Industrials",
-   "marketValue": 83.398
+   "marketValue": 81.727
   },
   {
    "ticker": "ILMN",
    "name": "Illumina, Inc.",
    "sector": "Health Care",
-   "marketValue": 34.253
+   "marketValue": 32.768
   },
   {
    "ticker": "INCY",
    "name": "Incyte",
    "sector": "Health Care",
-   "marketValue": 25.041
+   "marketValue": 24.001
   },
   {
    "ticker": "IR",
    "name": "Ingersoll Rand",
    "sector": "Industrials",
-   "marketValue": 32.327
+   "marketValue": 34.015
   },
   {
    "ticker": "PODD",
    "name": "Insulet Corporation",
    "sector": "Health Care",
-   "marketValue": 11.445
+   "marketValue": 9.48
   },
   {
    "ticker": "INTC",
    "name": "Intel",
    "sector": "Information Technology",
-   "marketValue": 309.705
+   "marketValue": 324.454
   },
   {
    "ticker": "IBKR",
    "name": "Interactive Brokers",
    "sector": "Financials",
-   "marketValue": 35.286
+   "marketValue": 34.989
   },
   {
    "ticker": "ICE",
    "name": "Intercontinental Exchange",
    "sector": "Financials",
-   "marketValue": 97.756
+   "marketValue": 100.829
   },
   {
    "ticker": "IFF",
    "name": "International Flavors & Fragrances",
    "sector": "Materials",
-   "marketValue": 22.369
+   "marketValue": 21.108
   },
   {
    "ticker": "IP",
    "name": "International Paper",
    "sector": "Materials",
-   "marketValue": 18.879
+   "marketValue": 16.653
   },
   {
    "ticker": "INTU",
    "name": "Intuit",
    "sector": "Information Technology",
-   "marketValue": 95.307
+   "marketValue": 71.811
   },
   {
    "ticker": "ISRG",
    "name": "Intuitive Surgical",
    "sector": "Health Care",
-   "marketValue": 170.315
+   "marketValue": 144.336
   },
   {
    "ticker": "IVZ",
    "name": "Invesco",
    "sector": "Financials",
-   "marketValue": 12.939
+   "marketValue": 12.92
   },
   {
    "ticker": "INVH",
    "name": "Invitation Homes",
    "sector": "Real Estate",
-   "marketValue": 16.039
+   "marketValue": 16.008
   },
   {
    "ticker": "IQV",
    "name": "IQVIA",
    "sector": "Health Care",
-   "marketValue": 43.473
+   "marketValue": 43.183
   },
   {
    "ticker": "IRM",
    "name": "Iron Mountain",
    "sector": "Real Estate",
-   "marketValue": 35.325
+   "marketValue": 31.85
   },
   {
    "ticker": "JBHT",
    "name": "J.B. Hunt",
    "sector": "Industrials",
-   "marketValue": 21.324
+   "marketValue": 22.462
   },
   {
    "ticker": "JBL",
    "name": "Jabil",
    "sector": "Information Technology",
-   "marketValue": 26.625
+   "marketValue": 26.568
   },
   {
    "ticker": "JKHY",
    "name": "Jack Henry & Associates",
    "sector": "Financials",
-   "marketValue": 12.561
+   "marketValue": 12.502
   },
   {
    "ticker": "J",
    "name": "Jacobs Solutions",
    "sector": "Industrials",
-   "marketValue": 18.739
+   "marketValue": 17.623
   },
   {
    "ticker": "JNJ",
    "name": "Johnson & Johnson",
    "sector": "Health Care",
-   "marketValue": 665.188
+   "marketValue": 644.87
   },
   {
    "ticker": "JCI",
    "name": "Johnson Controls",
    "sector": "Industrials",
-   "marketValue": 85.125
+   "marketValue": 86.372
   },
   {
    "ticker": "JPM",
    "name": "JPMorgan Chase",
    "sector": "Financials",
-   "marketValue": 935.063
+   "marketValue": 868.358
   },
   {
    "ticker": "KDP",
    "name": "Keurig Dr Pepper",
    "sector": "Consumer Staples",
-   "marketValue": 50.069
+   "marketValue": 50.309
   },
   {
    "ticker": "KEY",
    "name": "KeyCorp",
    "sector": "Financials",
-   "marketValue": 22.804
+   "marketValue": 21.183
   },
   {
    "ticker": "KEYS",
    "name": "Keysight Technologies",
    "sector": "Information Technology",
-   "marketValue": 48.666
+   "marketValue": 51.11
   },
   {
    "ticker": "KMB",
    "name": "Kimberly-Clark",
    "sector": "Consumer Staples",
-   "marketValue": 66.758
+   "marketValue": 66.737
   },
   {
    "ticker": "KIM",
    "name": "Kimco Realty",
    "sector": "Real Estate",
-   "marketValue": 17.197
+   "marketValue": 16.841
   },
   {
    "ticker": "KMI",
    "name": "Kinder Morgan",
    "sector": "Energy",
-   "marketValue": 70.218
+   "marketValue": 75.152
   },
   {
    "ticker": "KKR",
    "name": "KKR & Co.",
    "sector": "Financials",
-   "marketValue": 90.966
+   "marketValue": 86.48
   },
   {
    "ticker": "KLAC",
    "name": "KLA Corporation",
    "sector": "Information Technology",
-   "marketValue": 195.171
+   "marketValue": 194.194
   },
   {
    "ticker": "KHC",
    "name": "Kraft Heinz",
    "sector": "Consumer Staples",
-   "marketValue": 30.167
+   "marketValue": 30.069
   },
   {
    "ticker": "KR",
    "name": "Kroger",
    "sector": "Consumer Staples",
-   "marketValue": 40.733
+   "marketValue": 39.587
   },
   {
    "ticker": "LHX",
    "name": "L3Harris",
    "sector": "Industrials",
-   "marketValue": 48.364
+   "marketValue": 49.79
   },
   {
    "ticker": "LH",
    "name": "Labcorp",
    "sector": "Health Care",
-   "marketValue": 29.865
+   "marketValue": 30.977
   },
   {
    "ticker": "LRCX",
    "name": "Lam Research",
    "sector": "Information Technology",
-   "marketValue": 277.103
+   "marketValue": 252.308
   },
   {
    "ticker": "LVS",
    "name": "Las Vegas Sands",
    "sector": "Consumer Discretionary",
-   "marketValue": 26.387
+   "marketValue": 23.07
   },
   {
    "ticker": "LDOS",
    "name": "Leidos",
    "sector": "Industrials",
-   "marketValue": 16.552
+   "marketValue": 16.112
   },
   {
    "ticker": "LEN",
    "name": "Lennar",
    "sector": "Consumer Discretionary",
-   "marketValue": 21.932
+   "marketValue": 18.875
   },
   {
    "ticker": "LII",
    "name": "Lennox International",
    "sector": "Industrials",
-   "marketValue": 12.279
+   "marketValue": 11.988
   },
   {
    "ticker": "LLY",
    "name": "Lilly (Eli)",
    "sector": "Health Care",
-   "marketValue": 1263.068
+   "marketValue": 1254.675
   },
   {
    "ticker": "LIN",
    "name": "Linde plc",
    "sector": "Materials",
-   "marketValue": 240.9
+   "marketValue": 239.94
   },
   {
    "ticker": "LYV",
    "name": "Live Nation Entertainment",
    "sector": "Communication Services",
-   "marketValue": 42.674
+   "marketValue": 44.894
   },
   {
    "ticker": "LMT",
    "name": "Lockheed Martin",
    "sector": "Industrials",
-   "marketValue": 137.457
+   "marketValue": 139.982
   },
   {
    "ticker": "L",
    "name": "Loews Corporation",
    "sector": "Financials",
-   "marketValue": 22.582
+   "marketValue": 22.071
   },
   {
    "ticker": "LOW",
    "name": "Lowe's",
    "sector": "Consumer Discretionary",
-   "marketValue": 128.615
+   "marketValue": 133.067
   },
   {
    "ticker": "LULU",
    "name": "Lululemon Athletica",
    "sector": "Consumer Discretionary",
-   "marketValue": 12.979
+   "marketValue": 12.115
   },
   {
    "ticker": "LITE",
    "name": "Lumentum",
    "sector": "Information Technology",
-   "marketValue": 56.837
+   "marketValue": 53.355
   },
   {
    "ticker": "LYB",
    "name": "LyondellBasell",
    "sector": "Materials",
-   "marketValue": 20.351
+   "marketValue": 18.252
   },
   {
    "ticker": "MTB",
    "name": "M&T Bank",
    "sector": "Financials",
-   "marketValue": 32.283
+   "marketValue": 30.584
   },
   {
    "ticker": "MPC",
    "name": "Marathon Petroleum",
    "sector": "Energy",
-   "marketValue": 106.92
+   "marketValue": 102.844
   },
   {
    "ticker": "MAR",
    "name": "Marriott International",
    "sector": "Consumer Discretionary",
-   "marketValue": 109.406
+   "marketValue": 109.64
   },
   {
    "ticker": "MRSH",
    "name": "Marsh McLennan",
    "sector": "Financials",
-   "marketValue": 100.039
+   "marketValue": 101.684
   },
   {
    "ticker": "MLM",
    "name": "Martin Marietta Materials",
    "sector": "Materials",
-   "marketValue": 39.527
+   "marketValue": 38.368
   },
   {
    "ticker": "MRVL",
    "name": "Marvell Technology",
    "sector": "Information Technology",
-   "marketValue": 143.783
+   "marketValue": 138.451
   },
   {
    "ticker": "MAS",
    "name": "Masco",
    "sector": "Industrials",
-   "marketValue": 16.736
+   "marketValue": 16.807
   },
   {
    "ticker": "MA",
    "name": "Mastercard",
    "sector": "Financials",
-   "marketValue": 586.023
+   "marketValue": 587.077
   },
   {
    "ticker": "MKC",
    "name": "McCormick & Company",
    "sector": "Consumer Staples",
-   "marketValue": 13.582
+   "marketValue": 13.067
   },
   {
    "ticker": "MCD",
    "name": "McDonald's",
    "sector": "Consumer Discretionary",
-   "marketValue": 198.295
+   "marketValue": 195.767
   },
   {
    "ticker": "MCK",
    "name": "McKesson",
    "sector": "Health Care",
-   "marketValue": 124.686
+   "marketValue": 121.46
   },
   {
    "ticker": "MDT",
    "name": "Medtronic",
    "sector": "Health Care",
-   "marketValue": 134.258
+   "marketValue": 120.137
   },
   {
    "ticker": "MRK",
    "name": "Merck & Co.",
    "sector": "Health Care",
-   "marketValue": 370.964
+   "marketValue": 352.16
   },
   {
    "ticker": "META",
    "name": "Meta Platforms",
    "sector": "Communication Services",
-   "marketValue": 1610.805
+   "marketValue": 1648.456
   },
   {
    "ticker": "MET",
    "name": "MetLife",
    "sector": "Financials",
-   "marketValue": 65.384
+   "marketValue": 63.617
   },
   {
    "ticker": "MTD",
    "name": "Mettler Toledo",
    "sector": "Health Care",
-   "marketValue": 34.528
+   "marketValue": 33.953
   },
   {
    "ticker": "MGM",
    "name": "MGM Resorts",
    "sector": "Consumer Discretionary",
-   "marketValue": 8.304
+   "marketValue": 8.518
   },
   {
    "ticker": "MCHP",
    "name": "Microchip Technology",
    "sector": "Information Technology",
-   "marketValue": 40.91
+   "marketValue": 34.018
   },
   {
    "ticker": "MU",
    "name": "Micron Technology",
    "sector": "Information Technology",
-   "marketValue": 899.742
+   "marketValue": 828.933
   },
   {
    "ticker": "MSFT",
    "name": "Microsoft",
    "sector": "Information Technology",
-   "marketValue": 4127.479
+   "marketValue": 3518.345
   },
   {
    "ticker": "MAA",
    "name": "Mid-America Apartment Communities",
    "sector": "Real Estate",
-   "marketValue": 14.172
+   "marketValue": 13.563
   },
   {
    "ticker": "MRNA",
    "name": "Moderna",
    "sector": "Health Care",
-   "marketValue": 103.155
+   "marketValue": 100.654
   },
   {
    "ticker": "MDLZ",
    "name": "Mondelez International",
    "sector": "Consumer Staples",
-   "marketValue": 85.292
+   "marketValue": 85.166
   },
   {
    "ticker": "MPWR",
    "name": "Monolithic Power Systems",
    "sector": "Information Technology",
-   "marketValue": 61.531
+   "marketValue": 67.685
   },
   {
    "ticker": "MNST",
    "name": "Monster Beverage",
    "sector": "Consumer Staples",
-   "marketValue": 95.504
+   "marketValue": 85.847
   },
   {
    "ticker": "MCO",
    "name": "Moody's Corporation",
    "sector": "Financials",
-   "marketValue": 91.099
+   "marketValue": 84.288
   },
   {
    "ticker": "MS",
    "name": "Morgan Stanley",
    "sector": "Financials",
-   "marketValue": 303.563
+   "marketValue": 275.287
   },
   {
    "ticker": "MOS",
    "name": "Mosaic Company (The)",
    "sector": "Materials",
-   "marketValue": 6.873
+   "marketValue": 6.868
   },
   {
    "ticker": "MSI",
    "name": "Motorola Solutions",
    "sector": "Information Technology",
-   "marketValue": 82.249
+   "marketValue": 92.079
   },
   {
    "ticker": "MSCI",
    "name": "MSCI",
    "sector": "Financials",
-   "marketValue": 49.022
+   "marketValue": 47.654
   },
   {
    "ticker": "NDAQ",
    "name": "Nasdaq, Inc.",
    "sector": "Financials",
-   "marketValue": 61.32
+   "marketValue": 62.949
   },
   {
    "ticker": "NTAP",
    "name": "NetApp",
    "sector": "Information Technology",
-   "marketValue": 36.862
+   "marketValue": 33.334
   },
   {
    "ticker": "NFLX",
    "name": "Netflix",
    "sector": "Communication Services",
-   "marketValue": 276.444
+   "marketValue": 247.55
   },
   {
    "ticker": "NEM",
    "name": "Newmont",
    "sector": "Materials",
-   "marketValue": 122.739
+   "marketValue": 111.9
   },
   {
    "ticker": "NWSA",
    "name": "News Corp (Class A)",
    "sector": "Communication Services",
-   "marketValue": 16.442
+   "marketValue": 13.895
   },
   {
    "ticker": "NWS",
    "name": "News Corp (Class B)",
    "sector": "Communication Services",
-   "marketValue": 17.964
+   "marketValue": 15.437
   },
   {
    "ticker": "NEE",
    "name": "NextEra Energy",
    "sector": "Utilities",
-   "marketValue": 185.507
+   "marketValue": 183.85
   },
   {
    "ticker": "NKE",
    "name": "Nike, Inc.",
    "sector": "Consumer Discretionary",
-   "marketValue": 60.14
+   "marketValue": 52.914
   },
   {
    "ticker": "NI",
    "name": "NiSource",
    "sector": "Utilities",
-   "marketValue": 21.724
+   "marketValue": 21.686
   },
   {
    "ticker": "NDSN",
    "name": "Nordson Corporation",
    "sector": "Industrials",
-   "marketValue": 18.42
+   "marketValue": 18.76
   },
   {
    "ticker": "NSC",
    "name": "Norfolk Southern",
    "sector": "Industrials",
-   "marketValue": 77.3
+   "marketValue": 74.772
   },
   {
    "ticker": "NTRS",
    "name": "Northern Trust",
    "sector": "Financials",
-   "marketValue": 32.243
+   "marketValue": 31.428
   },
   {
    "ticker": "NOC",
    "name": "Northrop Grumman",
    "sector": "Industrials",
-   "marketValue": 74.634
+   "marketValue": 80.322
   },
   {
    "ticker": "NCLH",
    "name": "Norwegian Cruise Line Holdings",
    "sector": "Consumer Discretionary",
-   "marketValue": 8.543
+   "marketValue": 8.892
   },
   {
    "ticker": "NRG",
    "name": "NRG Energy",
    "sector": "Utilities",
-   "marketValue": 17.5
+   "marketValue": 21.553
   },
   {
    "ticker": "NUE",
    "name": "Nucor",
    "sector": "Materials",
-   "marketValue": 60.782
+   "marketValue": 58.789
   },
   {
    "ticker": "NVDA",
    "name": "Nvidia",
    "sector": "Information Technology",
-   "marketValue": 4832.539
+   "marketValue": 3689.662
   },
   {
    "ticker": "NVR",
    "name": "NVR, Inc.",
    "sector": "Consumer Discretionary",
-   "marketValue": 16.993
+   "marketValue": 15.093
   },
   {
    "ticker": "NXPI",
    "name": "NXP Semiconductors",
    "sector": "Information Technology",
-   "marketValue": 66.797
+   "marketValue": 67.555
   },
   {
    "ticker": "ORLY",
    "name": "O'Reilly Automotive",
    "sector": "Consumer Discretionary",
-   "marketValue": 74.297
+   "marketValue": 75.208
   },
   {
    "ticker": "OXY",
    "name": "Occidental Petroleum",
    "sector": "Energy",
-   "marketValue": 57.309
+   "marketValue": 56.284
   },
   {
    "ticker": "OKTA",
    "name": "Okta, Inc.",
    "sector": "Information Technology",
-   "marketValue": 33.4
+   "marketValue": 37.586
   },
   {
    "ticker": "ODFL",
    "name": "Old Dominion",
    "sector": "Industrials",
-   "marketValue": 37.198
+   "marketValue": 38.169
   },
   {
    "ticker": "OMC",
    "name": "Omnicom Group",
    "sector": "Communication Services",
-   "marketValue": 24.008
+   "marketValue": 25.334
   },
   {
    "ticker": "ON",
    "name": "ON Semiconductor",
    "sector": "Information Technology",
-   "marketValue": 27.733
+   "marketValue": 27.651
   },
   {
    "ticker": "OKE",
    "name": "Oneok",
    "sector": "Energy",
-   "marketValue": 55.858
+   "marketValue": 58.083
   },
   {
    "ticker": "ORCL",
    "name": "Oracle Corporation",
    "sector": "Information Technology",
-   "marketValue": 375.088
+   "marketValue": 333.829
   },
   {
    "ticker": "OTIS",
    "name": "Otis Worldwide",
    "sector": "Industrials",
-   "marketValue": 30.377
+   "marketValue": 30.07
   },
   {
    "ticker": "PCAR",
    "name": "Paccar",
    "sector": "Industrials",
-   "marketValue": 55.894
+   "marketValue": 58.521
   },
   {
    "ticker": "PKG",
    "name": "Packaging Corporation of America",
    "sector": "Materials",
-   "marketValue": 23.092
+   "marketValue": 22.022
   },
   {
    "ticker": "PLTR",
    "name": "Palantir Technologies",
    "sector": "Information Technology",
-   "marketValue": 413.711
+   "marketValue": 439.649
   },
   {
    "ticker": "PANW",
    "name": "Palo Alto Networks",
    "sector": "Information Technology",
-   "marketValue": 284.851
+   "marketValue": 329.87
   },
   {
    "ticker": "PH",
    "name": "Parker Hannifin",
    "sector": "Industrials",
-   "marketValue": 114.786
+   "marketValue": 121.337
   },
   {
    "ticker": "PAYX",
    "name": "Paychex",
    "sector": "Industrials",
-   "marketValue": 42.258
+   "marketValue": 41.294
   },
   {
    "ticker": "PYPL",
    "name": "PayPal",
    "sector": "Financials",
-   "marketValue": 50.006
+   "marketValue": 50.043
   },
   {
    "ticker": "PNR",
    "name": "Pentair",
    "sector": "Industrials",
-   "marketValue": 11.5
+   "marketValue": 11.276
   },
   {
    "ticker": "PEP",
    "name": "PepsiCo",
    "sector": "Consumer Staples",
-   "marketValue": 194.082
+   "marketValue": 194.763
   },
   {
    "ticker": "PFE",
    "name": "Pfizer",
    "sector": "Health Care",
-   "marketValue": 175.499
+   "marketValue": 162.816
   },
   {
    "ticker": "PCG",
    "name": "PG&E Corporation",
    "sector": "Utilities",
-   "marketValue": 40.232
+   "marketValue": 32.266
   },
   {
    "ticker": "PM",
    "name": "Philip Morris International",
    "sector": "Consumer Staples",
-   "marketValue": 329.304
+   "marketValue": 289.614
   },
   {
    "ticker": "PSX",
    "name": "Phillips 66",
    "sector": "Energy",
-   "marketValue": 101.274
+   "marketValue": 98.366
   },
   {
    "ticker": "PNW",
    "name": "Pinnacle West Capital",
    "sector": "Utilities",
-   "marketValue": 12.795
+   "marketValue": 12.584
   },
   {
    "ticker": "PNC",
    "name": "PNC Financial Services",
    "sector": "Financials",
-   "marketValue": 92.736
+   "marketValue": 87.549
   },
   {
    "ticker": "PPG",
    "name": "PPG Industries",
    "sector": "Materials",
-   "marketValue": 28.114
+   "marketValue": 27.478
   },
   {
    "ticker": "PPL",
    "name": "PPL Corporation",
    "sector": "Utilities",
-   "marketValue": 26.881
+   "marketValue": 26.937
   },
   {
    "ticker": "PFG",
    "name": "Principal Financial Group",
    "sector": "Financials",
-   "marketValue": 24.914
+   "marketValue": 23.251
   },
   {
    "ticker": "PG",
    "name": "Procter & Gamble",
    "sector": "Consumer Staples",
-   "marketValue": 387.811
+   "marketValue": 403.711
   },
   {
    "ticker": "PGR",
    "name": "Progressive Corporation",
    "sector": "Financials",
-   "marketValue": 136.046
+   "marketValue": 132.755
   },
   {
    "ticker": "PLD",
    "name": "Prologis",
    "sector": "Real Estate",
-   "marketValue": 124.836
+   "marketValue": 121.58
   },
   {
    "ticker": "PRU",
    "name": "Prudential Financial",
    "sector": "Financials",
-   "marketValue": 43.687
+   "marketValue": 41.65
   },
   {
    "ticker": "PTC",
    "name": "PTC Inc.",
    "sector": "Information Technology",
-   "marketValue": 21.203
+   "marketValue": 21.441
   },
   {
    "ticker": "PEG",
    "name": "Public Service Enterprise Group",
    "sector": "Utilities",
-   "marketValue": 36.501
+   "marketValue": 38.211
   },
   {
    "ticker": "PSA",
    "name": "Public Storage",
    "sector": "Real Estate",
-   "marketValue": 64.042
+   "marketValue": 62.133
   },
   {
    "ticker": "PHM",
    "name": "PulteGroup",
    "sector": "Consumer Discretionary",
-   "marketValue": 25.9
+   "marketValue": 23.402
   },
   {
    "ticker": "Q",
    "name": "Qnity Electronics",
    "sector": "Information Technology",
-   "marketValue": 24.85
+   "marketValue": 24.735
   },
   {
    "ticker": "QCOM",
    "name": "Qualcomm",
    "sector": "Information Technology",
-   "marketValue": 184.939
+   "marketValue": 179.787
   },
   {
    "ticker": "PWR",
    "name": "Quanta Services",
    "sector": "Industrials",
-   "marketValue": 87.459
+   "marketValue": 102.75
   },
   {
    "ticker": "DGX",
    "name": "Quest Diagnostics",
    "sector": "Health Care",
-   "marketValue": 28.22
+   "marketValue": 29.794
   },
   {
    "ticker": "RL",
    "name": "Ralph Lauren Corporation",
    "sector": "Consumer Discretionary",
-   "marketValue": 24.551
+   "marketValue": 24.211
   },
   {
    "ticker": "RJF",
    "name": "Raymond James Financial",
    "sector": "Financials",
-   "marketValue": 32.449
+   "marketValue": 31.049
   },
   {
    "ticker": "RDDT",
    "name": "Reddit",
    "sector": "Communication Services",
-   "marketValue": 19.674
+   "marketValue": 18.817
   },
   {
    "ticker": "O",
    "name": "Realty Income",
    "sector": "Real Estate",
-   "marketValue": 56.035
+   "marketValue": 56.404
   },
   {
    "ticker": "REG",
    "name": "Regency Centers",
    "sector": "Real Estate",
-   "marketValue": 14.071
+   "marketValue": 13.657
   },
   {
    "ticker": "REGN",
    "name": "Regeneron Pharmaceuticals",
    "sector": "Health Care",
-   "marketValue": 96.276
+   "marketValue": 103.767
   },
   {
    "ticker": "RF",
    "name": "Regions Financial Corporation",
    "sector": "Financials",
-   "marketValue": 24.732
+   "marketValue": 23.169
   },
   {
    "ticker": "RSG",
    "name": "Republic Services",
    "sector": "Industrials",
-   "marketValue": 74.762
+   "marketValue": 76.05
   },
   {
    "ticker": "RMD",
    "name": "ResMed",
    "sector": "Health Care",
-   "marketValue": 33.829
+   "marketValue": 33.226
   },
   {
    "ticker": "RVTY",
    "name": "Revvity",
    "sector": "Health Care",
-   "marketValue": 17.79
+   "marketValue": 17.487
   },
   {
    "ticker": "HOOD",
    "name": "Robinhood Markets",
    "sector": "Financials",
-   "marketValue": 78.712
+   "marketValue": 67.78
   },
   {
    "ticker": "ROK",
    "name": "Rockwell Automation",
    "sector": "Industrials",
-   "marketValue": 49.292
+   "marketValue": 44.417
   },
   {
    "ticker": "ROL",
    "name": "Rollins, Inc.",
    "sector": "Industrials",
-   "marketValue": 18.466
+   "marketValue": 18.285
   },
   {
    "ticker": "ROP",
    "name": "Roper Technologies",
    "sector": "Information Technology",
-   "marketValue": 48.748
+   "marketValue": 48.423
   },
   {
    "ticker": "ROST",
    "name": "Ross Stores",
    "sector": "Consumer Discretionary",
-   "marketValue": 78.502
+   "marketValue": 67.226
   },
   {
    "ticker": "RCL",
    "name": "Royal Caribbean Group",
    "sector": "Consumer Discretionary",
-   "marketValue": 89.108
+   "marketValue": 88.811
   },
   {
    "ticker": "RTX",
    "name": "RTX Corporation",
    "sector": "Industrials",
-   "marketValue": 267.769
+   "marketValue": 273.788
   },
   {
    "ticker": "SPGI",
    "name": "S&P Global",
    "sector": "Financials",
-   "marketValue": 139.642
+   "marketValue": 135.923
   },
   {
    "ticker": "CRM",
    "name": "Salesforce",
    "sector": "Information Technology",
-   "marketValue": 186.912
+   "marketValue": 158.555
   },
   {
    "ticker": "SNDK",
    "name": "Sandisk",
    "sector": "Information Technology",
-   "marketValue": 147.611
+   "marketValue": 101.322
   },
   {
    "ticker": "SBAC",
    "name": "SBA Communications",
    "sector": "Real Estate",
-   "marketValue": 20.413
+   "marketValue": 18.458
   },
   {
    "ticker": "SLB",
    "name": "Schlumberger",
    "sector": "Energy",
-   "marketValue": 76.104
+   "marketValue": 72.923
   },
   {
    "ticker": "STX",
    "name": "Seagate Technology",
    "sector": "Information Technology",
-   "marketValue": 127.879
+   "marketValue": 136.026
   },
   {
    "ticker": "SRE",
    "name": "Sempra",
    "sector": "Utilities",
-   "marketValue": 54.208
+   "marketValue": 53.229
   },
   {
    "ticker": "NOW",
    "name": "ServiceNow",
    "sector": "Information Technology",
-   "marketValue": 112.936
+   "marketValue": 92.894
   },
   {
    "ticker": "SHW",
    "name": "Sherwin-Williams",
    "sector": "Materials",
-   "marketValue": 87.817
+   "marketValue": 86.972
   },
   {
    "ticker": "SPG",
    "name": "Simon Property Group",
    "sector": "Real Estate",
-   "marketValue": 73.933
+   "marketValue": 75.032
   },
   {
    "ticker": "SKYD",
    "name": "Skydance",
    "sector": "Communication Services",
-   "marketValue": 42.304
+   "marketValue": 32.384
   },
   {
    "ticker": "SWKS",
    "name": "Skyworks Solutions",
    "sector": "Information Technology",
-   "marketValue": 19.5
+   "marketValue": 17.833
   },
   {
    "ticker": "SJM",
    "name": "J.M. Smucker Company (The)",
    "sector": "Consumer Staples",
-   "marketValue": 14.147
+   "marketValue": 14.237
   },
   {
    "ticker": "SW",
    "name": "Smurfit Westrock",
    "sector": "Materials",
-   "marketValue": 23.703
+   "marketValue": 21.671
   },
   {
    "ticker": "SNA",
    "name": "Snap-on",
    "sector": "Industrials",
-   "marketValue": 19.072
+   "marketValue": 18.51
   },
   {
    "ticker": "SOLV",
    "name": "Solventum",
    "sector": "Health Care",
-   "marketValue": 15.209
+   "marketValue": 14.515
   },
   {
    "ticker": "SO",
    "name": "Southern Company",
    "sector": "Utilities",
-   "marketValue": 107.122
+   "marketValue": 111.548
   },
   {
    "ticker": "LUV",
    "name": "Southwest Airlines",
    "sector": "Industrials",
-   "marketValue": 22.721
+   "marketValue": 22.664
   },
   {
    "ticker": "SWK",
    "name": "Stanley Black & Decker",
    "sector": "Industrials",
-   "marketValue": 17.87
+   "marketValue": 16.743
   },
   {
    "ticker": "SBUX",
    "name": "Starbucks",
    "sector": "Consumer Discretionary",
-   "marketValue": 125.069
+   "marketValue": 127.087
   },
   {
    "ticker": "STT",
    "name": "State Street Corporation",
    "sector": "Financials",
-   "marketValue": 47.181
+   "marketValue": 45.334
   },
   {
    "ticker": "STLD",
    "name": "Steel Dynamics",
    "sector": "Materials",
-   "marketValue": 34.149
+   "marketValue": 31.771
   },
   {
    "ticker": "STE",
    "name": "Steris",
    "sector": "Health Care",
-   "marketValue": 24.171
+   "marketValue": 25.282
   },
   {
    "ticker": "SYK",
    "name": "Stryker Corporation",
    "sector": "Health Care",
-   "marketValue": 129.302
+   "marketValue": 121.284
   },
   {
    "ticker": "SMCI",
    "name": "Supermicro",
    "sector": "Information Technology",
-   "marketValue": 19.446
+   "marketValue": 16.962
   },
   {
    "ticker": "SYF",
    "name": "Synchrony Financial",
    "sector": "Financials",
-   "marketValue": 24.413
+   "marketValue": 21.224
   },
   {
    "ticker": "SNPS",
    "name": "Synopsys",
    "sector": "Information Technology",
-   "marketValue": 88.718
+   "marketValue": 81.754
   },
   {
    "ticker": "SYY",
    "name": "Sysco",
    "sector": "Consumer Staples",
-   "marketValue": 37.849
+   "marketValue": 40.396
   },
   {
    "ticker": "TMUS",
    "name": "T-Mobile US",
    "sector": "Communication Services",
-   "marketValue": 168.604
+   "marketValue": 183.323
   },
   {
    "ticker": "TROW",
    "name": "T. Rowe Price",
    "sector": "Financials",
-   "marketValue": 24.014
+   "marketValue": 22.364
   },
   {
    "ticker": "TTWO",
    "name": "Take-Two Interactive",
    "sector": "Communication Services",
-   "marketValue": 39.06
+   "marketValue": 45.229
   },
   {
    "ticker": "TPR",
    "name": "Tapestry, Inc.",
    "sector": "Consumer Discretionary",
-   "marketValue": 24.866
+   "marketValue": 26.127
   },
   {
    "ticker": "TRGP",
    "name": "Targa Resources",
    "sector": "Energy",
-   "marketValue": 61.113
+   "marketValue": 66.37
   },
   {
    "ticker": "TGT",
    "name": "Target Corporation",
    "sector": "Consumer Staples",
-   "marketValue": 74.096
+   "marketValue": 78.8
   },
   {
    "ticker": "TEL",
    "name": "TE Connectivity",
    "sector": "Information Technology",
-   "marketValue": 63.313
+   "marketValue": 62.855
   },
   {
    "ticker": "TDY",
    "name": "Teledyne Technologies",
    "sector": "Information Technology",
-   "marketValue": 29.297
+   "marketValue": 30.833
   },
   {
    "ticker": "TER",
    "name": "Teradyne",
    "sector": "Information Technology",
-   "marketValue": 39.186
+   "marketValue": 38.282
   },
   {
    "ticker": "TSLA",
    "name": "Tesla, Inc.",
    "sector": "Consumer Discretionary",
-   "marketValue": 1522.552
+   "marketValue": 1677.471
   },
   {
    "ticker": "TXN",
    "name": "Texas Instruments",
    "sector": "Information Technology",
-   "marketValue": 284.779
+   "marketValue": 262.819
   },
   {
    "ticker": "TPL",
    "name": "Texas Pacific Land Corporation",
    "sector": "Energy",
-   "marketValue": 19.841
+   "marketValue": 18.83
   },
   {
    "ticker": "TXT",
    "name": "Textron",
    "sector": "Industrials",
-   "marketValue": 14.679
+   "marketValue": 14.164
   },
   {
    "ticker": "TMO",
    "name": "Thermo Fisher Scientific",
    "sector": "Health Care",
-   "marketValue": 261.643
+   "marketValue": 260.163
   },
   {
    "ticker": "TJX",
    "name": "TJX Companies",
    "sector": "Consumer Discretionary",
-   "marketValue": 159.232
+   "marketValue": 149.937
   },
   {
    "ticker": "TKO",
    "name": "TKO Group Holdings",
    "sector": "Communication Services",
-   "marketValue": 14.146
+   "marketValue": 14.782
   },
   {
    "ticker": "TSCO",
    "name": "Tractor Supply",
    "sector": "Consumer Discretionary",
-   "marketValue": 19.06
+   "marketValue": 19.688
   },
   {
    "ticker": "TT",
    "name": "Trane Technologies",
    "sector": "Industrials",
-   "marketValue": 89.852
+   "marketValue": 93.311
   },
   {
    "ticker": "TDG",
    "name": "TransDigm Group",
    "sector": "Industrials",
-   "marketValue": 67.265
+   "marketValue": 65.861
   },
   {
    "ticker": "TRV",
    "name": "Travelers Companies (The)",
    "sector": "Financials",
-   "marketValue": 83.855
+   "marketValue": 83.399
   },
   {
    "ticker": "TRMB",
    "name": "Trimble Inc.",
    "sector": "Information Technology",
-   "marketValue": 12.646
+   "marketValue": 12.723
   },
   {
    "ticker": "TFC",
    "name": "Truist Financial",
    "sector": "Financials",
-   "marketValue": 60.967
+   "marketValue": 57.15
   },
   {
    "ticker": "TWLO",
    "name": "Twilio",
    "sector": "Information Technology",
-   "marketValue": 33.036
+   "marketValue": 29.87
   },
   {
    "ticker": "TYL",
    "name": "Tyler Technologies",
    "sector": "Information Technology",
-   "marketValue": 16.826
+   "marketValue": 16.681
   },
   {
    "ticker": "TSN",
    "name": "Tyson Foods",
    "sector": "Consumer Staples",
-   "marketValue": 21.119
+   "marketValue": 21.568
   },
   {
    "ticker": "USB",
    "name": "U.S. Bancorp",
    "sector": "Financials",
-   "marketValue": 95.088
+   "marketValue": 91.724
   },
   {
    "ticker": "UBER",
    "name": "Uber",
    "sector": "Industrials",
-   "marketValue": 142.714
+   "marketValue": 135.0
   },
   {
    "ticker": "UDR",
    "name": "UDR, Inc.",
    "sector": "Real Estate",
-   "marketValue": 11.957
+   "marketValue": 11.601
   },
   {
    "ticker": "ULTA",
    "name": "Ulta Beauty",
    "sector": "Consumer Discretionary",
-   "marketValue": 28.403
+   "marketValue": 28.047
   },
   {
    "ticker": "UNP",
    "name": "Union Pacific Corporation",
    "sector": "Industrials",
-   "marketValue": 183.29
+   "marketValue": 178.887
   },
   {
    "ticker": "UAL",
    "name": "United Airlines Holdings",
    "sector": "Industrials",
-   "marketValue": 37.61
+   "marketValue": 34.959
   },
   {
    "ticker": "UPS",
    "name": "United Parcel Service",
    "sector": "Industrials",
-   "marketValue": 97.253
+   "marketValue": 100.243
   },
   {
    "ticker": "URI",
    "name": "United Rentals",
    "sector": "Industrials",
-   "marketValue": 69.581
+   "marketValue": 69.371
   },
   {
    "ticker": "UNH",
    "name": "UnitedHealth Group",
    "sector": "Health Care",
-   "marketValue": 367.457
+   "marketValue": 320.557
   },
   {
    "ticker": "UHS",
    "name": "Universal Health Services",
    "sector": "Health Care",
-   "marketValue": 11.579
+   "marketValue": 10.157
   },
   {
    "ticker": "VLO",
    "name": "Valero Energy",
    "sector": "Energy",
-   "marketValue": 101.888
+   "marketValue": 98.178
   },
   {
    "ticker": "VEEV",
    "name": "Veeva Systems",
    "sector": "Health Care",
-   "marketValue": 50.294
+   "marketValue": 43.861
   },
   {
    "ticker": "VTR",
    "name": "Ventas",
    "sector": "Real Estate",
-   "marketValue": 47.171
+   "marketValue": 46.634
   },
   {
    "ticker": "VLTO",
    "name": "Veralto",
    "sector": "Industrials",
-   "marketValue": 28.452
+   "marketValue": 29.154
   },
   {
    "ticker": "VRSN",
    "name": "Verisign",
    "sector": "Information Technology",
-   "marketValue": 28.527
+   "marketValue": 30.162
   },
   {
    "ticker": "VRSK",
    "name": "Verisk Analytics",
    "sector": "Industrials",
-   "marketValue": 25.751
+   "marketValue": 26.431
   },
   {
    "ticker": "VZ",
    "name": "Verizon",
    "sector": "Communication Services",
-   "marketValue": 191.356
+   "marketValue": 197.179
   },
   {
    "ticker": "VRTX",
    "name": "Vertex Pharmaceuticals",
    "sector": "Health Care",
-   "marketValue": 139.16
+   "marketValue": 135.326
   },
   {
    "ticker": "VRT",
    "name": "Vertiv",
    "sector": "Industrials",
-   "marketValue": 79.149
+   "marketValue": 77.418
   },
   {
    "ticker": "VTRS",
    "name": "Viatris",
    "sector": "Health Care",
-   "marketValue": 22.076
+   "marketValue": 22.797
   },
   {
    "ticker": "VICI",
    "name": "Vici Properties",
    "sector": "Real Estate",
-   "marketValue": 27.802
+   "marketValue": 26.894
   },
   {
    "ticker": "V",
    "name": "Visa Inc.",
    "sector": "Financials",
-   "marketValue": 815.952
+   "marketValue": 805.587
   },
   {
    "ticker": "VST",
    "name": "Vistra Corp.",
    "sector": "Utilities",
-   "marketValue": 40.374
+   "marketValue": 45.683
   },
   {
    "ticker": "VMRK",
    "name": "Vivmark Residential",
    "sector": "Real Estate",
-   "marketValue": 49.305
+   "marketValue": 50.277
   },
   {
    "ticker": "VMC",
    "name": "Vulcan Materials Company",
    "sector": "Materials",
-   "marketValue": 38.207
+   "marketValue": 36.739
   },
   {
    "ticker": "VYLR",
    "name": "Vylor",
    "sector": "Consumer Staples",
-   "marketValue": 47.545
+   "marketValue": 46.404
   },
   {
    "ticker": "WRB",
    "name": "W. R. Berkley Corporation",
    "sector": "Financials",
-   "marketValue": 28.499
+   "marketValue": 28.765
   },
   {
    "ticker": "GWW",
    "name": "W. W. Grainger",
    "sector": "Industrials",
-   "marketValue": 70.152
+   "marketValue": 67.869
   },
   {
    "ticker": "WAB",
    "name": "Wabtec",
    "sector": "Industrials",
-   "marketValue": 49.497
+   "marketValue": 50.617
   },
   {
    "ticker": "WMT",
    "name": "Walmart",
    "sector": "Consumer Staples",
-   "marketValue": 1024.802
+   "marketValue": 1012.258
   },
   {
    "ticker": "DIS",
    "name": "Walt Disney Company (The)",
    "sector": "Communication Services",
-   "marketValue": 205.389
+   "marketValue": 223.581
   },
   {
    "ticker": "WM",
    "name": "Waste Management",
    "sector": "Industrials",
-   "marketValue": 94.832
+   "marketValue": 97.464
   },
   {
    "ticker": "WAT",
    "name": "Waters Corporation",
    "sector": "Health Care",
-   "marketValue": 45.912
+   "marketValue": 94.8
   },
   {
    "ticker": "WEC",
    "name": "WEC Energy Group",
    "sector": "Utilities",
-   "marketValue": 38.857
+   "marketValue": 39.13
   },
   {
    "ticker": "WFC",
    "name": "Wells Fargo",
    "sector": "Financials",
-   "marketValue": 262.452
+   "marketValue": 248.583
   },
   {
    "ticker": "WELL",
    "name": "Welltower",
    "sector": "Real Estate",
-   "marketValue": 181.928
+   "marketValue": 179.701
   },
   {
    "ticker": "WST",
    "name": "West Pharmaceutical Services",
    "sector": "Health Care",
-   "marketValue": 28.476
+   "marketValue": 25.663
   },
   {
    "ticker": "WDC",
    "name": "Western Digital",
    "sector": "Information Technology",
-   "marketValue": 121.217
+   "marketValue": 124.826
   },
   {
    "ticker": "WY",
    "name": "Weyerhaeuser",
    "sector": "Real Estate",
-   "marketValue": 15.667
+   "marketValue": 14.948
   },
   {
    "ticker": "WSM",
    "name": "Williams-Sonoma, Inc.",
    "sector": "Consumer Discretionary",
-   "marketValue": 31.81
+   "marketValue": 22.757
   },
   {
    "ticker": "WMB",
    "name": "Williams Companies",
    "sector": "Energy",
-   "marketValue": 84.839
+   "marketValue": 91.134
   },
   {
    "ticker": "WTW",
    "name": "Willis Towers Watson",
    "sector": "Financials",
-   "marketValue": 31.111
+   "marketValue": 32.74
   },
   {
    "ticker": "WDAY",
    "name": "Workday, Inc.",
    "sector": "Information Technology",
-   "marketValue": 48.643
+   "marketValue": 41.638
   },
   {
    "ticker": "WYNN",
    "name": "Wynn Resorts",
    "sector": "Consumer Discretionary",
-   "marketValue": 8.483
+   "marketValue": 8.466
   },
   {
    "ticker": "XEL",
    "name": "Xcel Energy",
    "sector": "Utilities",
-   "marketValue": 51.671
+   "marketValue": 52.823
   },
   {
    "ticker": "XYL",
    "name": "Xylem Inc.",
    "sector": "Industrials",
-   "marketValue": 23.174
+   "marketValue": 22.534
   },
   {
    "ticker": "YUM",
    "name": "Yum! Brands",
    "sector": "Consumer Discretionary",
-   "marketValue": 44.737
+   "marketValue": 44.445
   },
   {
    "ticker": "ZBRA",
    "name": "Zebra Technologies",
    "sector": "Information Technology",
-   "marketValue": 15.683
+   "marketValue": 15.662
   },
   {
    "ticker": "ZBH",
    "name": "Zimmer Biomet",
    "sector": "Health Care",
-   "marketValue": 21.01
+   "marketValue": 20.053
   },
   {
    "ticker": "ZTS",
    "name": "Zoetis",
    "sector": "Health Care",
-   "marketValue": 36.86
+   "marketValue": 31.977
   }
  ]
 }
