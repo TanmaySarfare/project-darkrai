@@ -13577,8 +13577,8 @@
  ],
  "build": {
   "rulesVersion": "v1.0",
-  "generatedAt": "2026-12-17T03:29:37+00:00",
-  "latestDailyClose": "2026-12-16",
+  "generatedAt": "2026-12-19T02:34:08+00:00",
+  "latestDailyClose": "2026-12-18",
   "yfinance": "1.5.2",
   "unverified": [
    "BCI assets $3.2 billion",
